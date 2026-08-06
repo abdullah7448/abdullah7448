@@ -61,9 +61,7 @@
     <img src="https://streak-stats.demolab.com/?user=abdullah7448&theme=dracula&hide_border=true&background=0D1117" alt="GitHub Streak" />
   </a>
   <br><br>
-  <a href="https://github.com/abdullah7448?tab=repositories" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullah7448&layout=compact&theme=dracula&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-  </a>
+
 </div>
 
 <hr>
