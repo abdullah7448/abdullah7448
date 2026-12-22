@@ -1,95 +1,42 @@
-<div align="center">
-  <h1>Hi there, I'm MD ABDULLAH 👋</h1>
-  <h3>Full Stack WordPress Developer | Security & Server Expert | Headless CMS Enthusiast</h3>
+<h1 align="center">Hi, I'm Md Abdullah 👋</h1>
+<h3 align="center">Full-Stack Web Developer · WordPress, WooCommerce & Laravel · GA4, GTM & Server-Side Tracking</h3>
 
-  <p>
-    <a href="https://abdullah-wpdev.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/>
-    </a>
-    <a href="mailto:abdullah.devmail@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-    </a>
-  </p>
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/md-abdullah7448/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://abdullah-wpdev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="mailto:abdullah.devmail@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-<hr>
+I build fast online stores, business websites and web apps — and set up tracking so every sale is measured.
+3.5+ years · 50+ websites delivered · Dhaka, Bangladesh 🇧🇩
 
-<h2>👨‍💻 About Me</h2>
-<ul>
-  <li>💻 I’m currently working as a <strong>Wordpress Landing Page Specialist</strong> at <em>Buzzblu</em>.</li>
-  <li>🚀 I have over <strong>3.5+ years of experience</strong> in custom theme and plugin development.</li>
-  <li>🛡️ Deeply specialized in <strong>Website Security, Malware Removal, and Hacked Site Recovery</strong>.</li>
-  <li>⚙️ Highly proficient in Server Management, including <strong>cPanel, VPS, and DNS configuration</strong>.</li>
-  <li>⚡ Dedicated to delivering secure, high-performance, and user-focused web solutions using <strong>React.js & Headless CMS</strong>.</li>
-  <li>📫 Reach out to me: <strong><a href="mailto:abdullah.devmail@gmail.com">abdullah.devmail@gmail.com</a></strong></li>
-</ul>
+### 🚀 What I do
+- **WordPress & WooCommerce** — custom themes, plugins, Elementor Pro, fast checkout, payment & delivery setup
+- **Laravel & PHP** — custom ecommerce stores, CRM / HRM / admin dashboards, REST APIs
+- **Landing pages** — high-converting product pages for Facebook & TikTok ad traffic
+- **Tracking & analytics** — GA4, Google Tag Manager, server-side GTM, Meta Pixel + Conversions API, TikTok Events API
+- **Security & hosting** — malware removal, speed optimisation, VPS, CyberPanel, DNS, SSL, deployments
 
-<hr>
+### 🛠️ Tech stack
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,wordpress,mysql,js,ts,react,nextjs,tailwind,bootstrap,html,css,git,github,linux,nginx,vercel&perline=9" />
+</p>
 
-<h2>🛠️ Tech Stack & Skills</h2>
-<div align="center">
-  <p>
-    <!-- Core Web Technologies -->
-    <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-    <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  </p>
-  <p>
-    <!-- WordPress Ecosystem -->
-    <img src="https://img.shields.io/badge/WordPress-%23117EB9.svg?style=for-the-badge&logo=WordPress&logoColor=white" alt="WordPress" />
-    <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=WooCommerce&logoColor=white" alt="WooCommerce" />
-    <img src="https://img.shields.io/badge/Elementor-D63384?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor" />
-  </p>
-  <p>
-    <!-- Databases & Infrastructure -->
-    <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-    <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cPanel&logoColor=white" alt="cPanel" />
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  </p>
-</div>
+### 🌟 Featured work
+| Project | What it is | Stack |
+|---|---|---|
+| **[Quicon](https://quiconbd.com)** | Custom ecommerce store for a footwear brand — catalog, COD checkout, admin panel | Laravel · MySQL · GTM |
+| **Telesales CRM & CDP** | Internal app for a sales team — call lists, follow-ups, orders, courier booking, synced customer data | Laravel · Blade |
+| **[HRM Portal](https://app.buzzblu.com/apply/buzzblu-hub)** | Hiring & employee portal — job applications, applicant tracking, attendance | Laravel · Blade |
+| **Server-side tracking** | Web + server GTM, GA4, Meta CAPI & TikTok with event deduplication | GTM · GA4 · CAPI |
+| **[Psorix](https://psorix.com) / [HHScalp](https://hhscalp.com)** | High-converting single-product landing pages | PHP · GTM |
+| **[Hedaaya](https://hedaaya.com) · [Marvique](https://marviquebd.com)** | Ecommerce stores for Bangladeshi brands | WooCommerce · Laravel |
 
-<hr>
+### 📊 GitHub stats
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=abdullah7448&show_icons=true&hide_border=true&theme=github_dark" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullah7448&layout=compact&hide_border=true&theme=github_dark" />
+</p>
 
-<h2>📊 GitHub Stats</h2>
-<div align="center">
-  <a href="https://github.com/abdullah7448?tab=repositories" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api?username=abdullah7448&show_icons=true&theme=dracula&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  </a>
-  <br><br>
-  <a href="https://github.com/abdullah7448?tab=repositories" target="_blank">
-    <img src="https://streak-stats.demolab.com/?user=abdullah7448&theme=dracula&hide_border=true&background=0D1117" alt="GitHub Streak" />
-  </a>
-  <br><br>
-
-</div>
-
-<hr>
-
-<h2>💼 Work Experience</h2>
-<table width="100%" border="1" cellspacing="0" cellpadding="8">
-  <thead>
-    <tr align="left">
-      <th>Role</th>
-      <th>Company</th>
-      <th>Duration</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Wordpress Landing Page Specialist</strong></td>
-      <td>Buzzblu (Jatrabari, Dhaka)</td>
-      <td>Dec 2025 - Present</td>
-    </tr>
-    <tr>
-      <td><strong>Web Developer</strong></td>
-      <td>DUSRA Soft. Limited (Dhanmondi, Dhaka)</td>
-      <td>Jan 2024 - Nov 2025</td>
-    </tr>
-    <tr>
-      <td><strong>Frontend Developer & Elementor Expert</strong></td>
-      <td>Softvence Agency (Mohakhali, Dhaka)</td>
-      <td>Feb 2023 - Dec 2023</td>
-    </tr>
-  </tbody>
-</table>
+### 💬 Let's work together
+Need a new store, a fix, or tracking you can trust? Message me on [LinkedIn](https://www.linkedin.com/in/md-abdullah7448/) or email **abdullah.devmail@gmail.com**.
