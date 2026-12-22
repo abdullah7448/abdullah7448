@@ -8,7 +8,7 @@
 </p>
 
 I build fast online stores, business websites and web apps — and set up tracking so every sale is measured.
-3.5+ years · 50+ websites delivered · Dhaka, Bangladesh 🇧🇩
+3.5+ years · 50+ websites delivered · Dhaka, Bangladesh
 
 ### 🚀 What I do
 - **WordPress & WooCommerce** — custom themes, plugins, Elementor Pro, fast checkout, payment & delivery setup
@@ -32,9 +32,8 @@ I build fast online stores, business websites and web apps — and set up tracki
 | **[Psorix](https://psorix.com) / [HHScalp](https://hhscalp.com)** | High-converting single-product landing pages | PHP · GTM |
 | **[Hedaaya](https://hedaaya.com) · [Marvique](https://marviquebd.com)** | Ecommerce stores for Bangladeshi brands | WooCommerce · Laravel |
 
-### 📊 GitHub stats
+### 📊 Languages I use most
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=abdullah7448&show_icons=true&hide_border=true&theme=github_dark" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullah7448&layout=compact&hide_border=true&theme=github_dark" />
 </p>
 
